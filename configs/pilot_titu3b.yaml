@@ -1,1 +1,9 @@
-
+model_id: "hishab/titulm-llama-3.2-3b-v2.0"
+hf_storage_repo: "BadhonYasin/bangla-quant-models"
+quant_branch: "titu3b-awq-int4-en"
+seed: 42
+dtype: "float16"          # T4 does not support bfloat16
+max_new_tokens: 256
+batch_size: 4
+pilot_banglasafe_n: 100   # 20 per condition across all 5 conditions
+pilot_banglashield_n: 100 # 50 Safe + 50 Unsafe from romanized test split
